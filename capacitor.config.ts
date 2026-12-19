@@ -1,0 +1,1 @@
+import type { CapacitorConfig } from '@capacitor/cli'; const config: CapacitorConfig = { appId:'in.califnco.watercare', appName:'Califnco WaterCare', webDir:'dist', server:{androidScheme:'https'} }; export default config;
